@@ -1,0 +1,16 @@
+{
+  "vertex": "shpak:core/fog/volumetric_fog",
+  "fragment": "shpak:core/fog/volumetric_fog",
+  "samplers": [
+    { "name": "Sampler0" }
+  ],
+  "uniforms": [
+    { "name": "InvViewProj", "type": "matrix4x4", "count": 16, "values": [ 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0 ] },
+    { "name": "CameraPos", "type": "float", "count": 4, "values": [ 0.0, 0.0, 0.0, 0.0 ] },
+    { "name": "ColorA", "type": "float", "count": 4, "values": [ 0.1, 0.16, 0.28, 1.0 ] },
+    { "name": "ColorB", "type": "float", "count": 4, "values": [ 0.5, 0.8, 1.0, 0.6 ] },
+    { "name": "Params", "type": "float", "count": 4, "values": [ 0.0, 64.0, 24.0, 160.0 ] },
+    { "name": "Params2", "type": "float", "count": 4, "values": [ 0.0, 16.0, 6.0, 1.0 ] },
+    { "name": "Light", "type": "float", "count": 4, "values": [ 0.0, 1.0, 0.0, 0.7 ] }
+  ]
+}

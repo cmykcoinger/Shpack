@@ -1,0 +1,18 @@
+{
+  "vertex": "shpak:core/target_scan/target_scan_surface",
+  "fragment": "shpak:core/target_scan/target_scan_surface",
+  "samplers": [
+    { "name": "Sampler0" }
+  ],
+  "uniforms": [
+    { "name": "ModelViewMat", "type": "matrix4x4", "count": 16, "values": [1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0] },
+    { "name": "ProjMat", "type": "matrix4x4", "count": 16, "values": [1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0] },
+    { "name": "phase", "type": "float", "count": 1, "values": [0.0] },
+    { "name": "appear", "type": "float", "count": 1, "values": [1.0] },
+    { "name": "glowStrength", "type": "float", "count": 1, "values": [1.0] },
+    { "name": "hit", "type": "float", "count": 1, "values": [0.0] },
+    { "name": "primaryColor", "type": "float", "count": 3, "values": [1.0, 0.0, 0.0] },
+    { "name": "secondaryColor", "type": "float", "count": 3, "values": [1.0, 0.15, 0.19] },
+    { "name": "scanDirection", "type": "float", "count": 1, "values": [1.0] }
+  ]
+}

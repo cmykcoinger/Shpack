@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "id": "shpak",
+  "version": "1.0.0",
+  "name": "cracked by t.me/readysrs",
+  "description": "best dlc",
+  "authors": [
+    "whylol, prince"
+  ],
+  "contact": {
+    "homepage": "https://fabricmc.net/",
+    "sources": "https://github.com/FabricMC/fabric-example-mod"
+  },
+  "license": "CC0-1.0",
+  "icon": "assets/shpak/icon.png",
+  "environment": "*",
+  "jars": [
+    {
+      "file": "META-INF/jars/baritone-standalone-fabric-1.13.1.jar"
+    },
+    {
+      "file": "META-INF/jars/shpak-fabric-api-0.119.4+1.21.4.jar"
+    }
+  ],
+  "entrypoints": {
+    "main": [
+      "fun.shpak.core.Shpak::INSTANCE"
+    ]
+  },
+  "mixins": [
+    "shpak.mixins.json"
+  ],
+  "accessWidener": "shpak.accesswidener",
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

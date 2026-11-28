@@ -1,0 +1,18 @@
+{
+  "vertex": "shpak:core/kawase_down/kawase_down",
+  "fragment": "shpak:core/hands/hands_outline",
+  "samplers": [
+    { "name": "Sampler0" },
+    { "name": "Sampler1" }
+  ],
+  "uniforms": [
+    { "name": "ModelViewMat", "type": "matrix4x4", "count": 16, "values": [1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0] },
+    { "name": "ProjMat",       "type": "matrix4x4", "count": 16, "values": [1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0] },
+    { "name": "texelSize",     "type": "float", "count": 2, "values": [0.001, 0.001] },
+    { "name": "colorMain",     "type": "float", "count": 3, "values": [0.54, 0.60, 1.0] },
+    { "name": "colorOff",      "type": "float", "count": 3, "values": [1.0, 0.75, 0.2] },
+    { "name": "mainSide",      "type": "float", "count": 1, "values": [1.0] },
+    { "name": "thickness",     "type": "float", "count": 1, "values": [1.5] },
+    { "name": "intensity",     "type": "float", "count": 1, "values": [1.0] }
+  ]
+}
