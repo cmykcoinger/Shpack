@@ -25,9 +25,6 @@ repositories {
         name = "SpongePowered"
         url = "https://repo.spongepowered.org/repository/maven-public/"
     }
-    flatDir {
-        dirs 'libs'
-    }
 }
 
 dependencies {
@@ -38,11 +35,11 @@ dependencies {
 
     // Lombok for annotations (compileOnly is sufficient since code is already decompiled)
     compileOnly 'org.projectlombok:lombok:1.18.34'
-
+    annotationProcessor 'org.projectlombok:lombok:1.18.34'
 
     // Local embedded libraries from readysrs
-    modImplementation fileTree(dir: 'libs', include: ['*.jar'])
-    modLocalRuntime fileTree(dir: 'dev-mods', include: ['*.jar'])
+    modImplementation files(fileTree(dir: 'libs', include: ['*.jar']))
+    modLocalRuntime files(fileTree(dir: 'dev-mods', include: ['*.jar']))
 }
 
 processResources {
@@ -58,14 +55,6 @@ tasks.withType(JavaCompile).configureEach {
     it.options.release = 21
     it.options.encoding = "UTF-8"
     it.options.compilerArgs << "-Xmaxerrs" << "5000"
-}
-
-// Minecraft 1.21.4 and its native libraries run on Java 21. Gradle itself
-// continues to use the newer JDK required by the selected Gradle version.
-tasks.withType(JavaExec).configureEach {
-    javaLauncher = javaToolchains.launcherFor {
-        languageVersion = JavaLanguageVersion.of(21)
-    }
 }
 
 java {
