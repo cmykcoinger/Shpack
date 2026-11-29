@@ -1,4 +1,6 @@
 package fun.shpak.util.player;
+import net.minecraft.item.ItemStack;
+import net.minecraft.text.Text;
 
 import fun.shpak.util.system.AnimationModel;
 import java.util.ArrayList;
