@@ -23,11 +23,11 @@ repositories {
 
 dependencies {
     minecraft "com.mojang:minecraft:${project.minecraft_version}"
-    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    implementation "net.fabricmc:fabric-loader:${project.loader_version}"
     compileOnly 'org.projectlombok:lombok:1.18.34'
     annotationProcessor 'org.projectlombok:lombok:1.18.34'
-    modImplementation files(fileTree(dir: 'libs', include: ['*.jar']))
-    modLocalRuntime files(fileTree(dir: 'dev-mods', include: ['*.jar']))
+    implementation files(fileTree(dir: 'libs', include: ['*.jar']))
+    implementation files(fileTree(dir: 'dev-mods', include: ['*.jar']))
 }
 
 processResources {
