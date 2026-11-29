@@ -12,7 +12,7 @@ base {
 }
 
 loom {
-    accessWidenerPath = file("src/main/resources/shpak.accesswidener")
+    //     accessWidenerPath = file("src/main/resources/shpak.accesswidener")
 }
 
 repositories {
@@ -26,7 +26,7 @@ dependencies {
     implementation "net.fabricmc:fabric-loader:${project.loader_version}"
     compileOnly 'org.projectlombok:lombok:1.18.34'
     annotationProcessor 'org.projectlombok:lombok:1.18.34'
-    implementation files(fileTree(dir: 'libs', include: ['*.jar']))
+    //     implementation files(fileTree(dir: 'libs', include: ['*.jar']))
     //     implementation files(fileTree(dir: 'dev-mods', include: ['*.jar']))
 }
 
